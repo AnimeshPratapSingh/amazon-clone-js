@@ -60,12 +60,12 @@ AmazonClone/
 │   └── ...
 │
 └── README.md
+```
 📸 Screenshots
-🖥️ Homepage Preview
 
-Add your screenshots here.
+![Homepage](https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Interface.png?raw=true)
+![Homepage](https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Screenshot.png?raw=true)
 
-![Homepage](images/screenshot.png)
 
 🎯 Learning Outcomes
 Through this project, I improved my understanding of:
@@ -93,11 +93,3 @@ LeetCode: https://leetcode.com/u/animesh_pratap_singh_22/
 ⭐ Support
 
 If you found this project helpful, consider giving it a ⭐ on GitHub!
-
-📄 License
-
-This project is created for educational and learning purposes only.
-
-<div align="center">
-💻 Made with ❤️ by Animesh Pratap Singh
-</div> ```
