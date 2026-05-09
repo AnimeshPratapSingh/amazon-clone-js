@@ -8,9 +8,9 @@
 ![Responsive](https://img.shields.io/badge/Responsive-Design-green?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
-### 🚀 Modern Amazon-inspired E-Commerce Frontend Clone
+### 🚀 Modern Amazon-Inspired E-Commerce Frontend Clone
 
-A responsive Amazon Clone built using **HTML, CSS, and JavaScript** featuring modern UI design, interactive components, and mobile-friendly layouts.
+A responsive Amazon Clone built using **HTML, CSS, and JavaScript** featuring a modern UI design, interactive components, and mobile-friendly layouts.
 
 </div>
 
@@ -25,7 +25,7 @@ This project is a frontend clone of Amazon designed to replicate the core shoppi
 # ✨ Features
 
 ✅ Fully Responsive Design  
-✅ Amazon-inspired Homepage  
+✅ Amazon-Inspired Homepage  
 ✅ Navigation Bar with Search Section  
 ✅ Hero Banner Section  
 ✅ Product Cards & Shopping Layout  
@@ -61,35 +61,61 @@ AmazonClone/
 │
 └── README.md
 ```
-📸 Screenshots
 
-![Homepage](https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Interface.png?raw=true)
-![Homepage](https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Screenshot.png?raw=true)
+---
 
+# 📸 Screenshots
 
-🎯 Learning Outcomes
+## 🖥️ Homepage UI
+
+<p align="center">
+  <img src="https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Interface.png?raw=true" width="800" alt="Amazon Clone Interface"/>
+</p>
+
+## 📱 Responsive Layout
+
+<p align="center">
+  <img src="https://github.com/AnimeshPratapSingh/amazon-clone-js/blob/main/Screenshot.png?raw=true" width="800" alt="Amazon Clone Screenshot"/>
+</p>
+
+---
+
+# 🎯 Learning Outcomes
+
 Through this project, I improved my understanding of:
-Responsive Web Design
-Frontend Development
-UI Cloning Techniques
-CSS Flexbox & Grid
-JavaScript DOM Manipulation
-Git & GitHub Workflow
-Clean Code Practices
 
-📈 Future Improvements
-🔹 Add Login Authentication
-🔹 Add Shopping Cart Functionality
-🔹 Integrate Payment Gateway
-🔹 Add Product Search Feature
-🔹 Backend Integration
-🔹 Database Connectivity
+- Responsive Web Design  
+- Frontend Development  
+- UI Cloning Techniques  
+- CSS Flexbox & Grid  
+- JavaScript DOM Manipulation  
+- Git & GitHub Workflow  
+- Clean Code Practices  
 
-👨‍💻 Author
-Animesh Pratap Singh
-🌐 Connect With Me
-GitHub: https://github.com/AnimeshPratapSingh
-LeetCode: https://leetcode.com/u/animesh_pratap_singh_22/
-⭐ Support
+---
+
+# 📈 Future Improvements
+
+🔹 Add Login Authentication  
+🔹 Add Shopping Cart Functionality  
+🔹 Integrate Payment Gateway  
+🔹 Add Product Search Feature  
+🔹 Backend Integration  
+🔹 Database Connectivity  
+
+---
+
+# 👨‍💻 Author
+
+## Animesh Pratap Singh
+
+### 🌐 Connect With Me
+
+- GitHub: https://github.com/AnimeshPratapSingh  
+- LeetCode: https://leetcode.com/u/animesh_pratap_singh_22/  
+
+---
+
+# ⭐ Support
 
 If you found this project helpful, consider giving it a ⭐ on GitHub!
